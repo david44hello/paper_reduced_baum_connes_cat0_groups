@@ -1,0 +1,67 @@
+-- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
+module
+
+import BaumConnesCAT0
+
+#print axioms BaumConnesCAT0.lem_2_3
+#print axioms BaumConnesCAT0.UniformMH.uniformODH
+#print axioms BaumConnesCAT0.uniformODH_of_dist_le
+#print axioms BaumConnesCAT0.thm_4_1
+#print axioms BaumConnesCAT0.thm_4_1_finite
+#print axioms BaumConnesCAT0.memODH_plane
+#print axioms BaumConnesCAT0.memODH_euclideanSpace
+#print axioms BaumConnesCAT0.euclideanSpace_unbounded
+#print axioms BaumConnesCAT0.range_nonempty
+#print axioms BaumConnesCAT0.norm_map_ofReal
+#print axioms BaumConnesCAT0.UniformODH.of_hasCuts
+#print axioms BaumConnesCAT0.MemODH.of_hasCuts
+#print axioms BaumConnesCAT0.UniformODH.of_isQIEmbedding
+#print axioms BaumConnesCAT0.prop_2_4_1
+#print axioms BaumConnesCAT0.prop_2_4_1_invariant
+#print axioms BaumConnesCAT0.prop_2_4_2
+#print axioms BaumConnesCAT0.prop_2_4_2_odh
+#print axioms BaumConnesCAT0.thm_4_2_odh
+#print axioms BaumConnesCAT0.thm_4_2_odh_undistorted
+#print axioms BaumConnesCAT0.thm_4_4_1
+#print axioms BaumConnesCAT0.thm_4_4_2
+#print axioms BaumConnesCAT0.trace_estimate
+#print axioms BaumConnesCAT0.zeroDecay_of_hom
+#print axioms BaumConnesCAT0.thm_2_5_decay
+#print axioms BaumConnesCAT0.cor_2_6_subgroup_decay
+#print axioms BaumConnesCAT0.cor_2_6_extension_decay
+#print axioms BaumConnesCAT0.IsCubeSkeleton.memODH
+#print axioms BaumConnesCAT0.thm_4_4_3
+#print axioms BaumConnesCAT0.Cox.memODH_length
+#print axioms BaumConnesCAT0.thm_4_5_odh
+#print axioms BaumConnesCAT0.thm_4_5_decay
+#print axioms BaumConnesCAT0.thm_2_5_baumConnes
+#print axioms BaumConnesCAT0.cor_2_6_subgroup_baumConnes
+#print axioms BaumConnesCAT0.cor_2_6_extension_baumConnes
+#print axioms BaumConnesCAT0.thm_4_2_decay
+#print axioms BaumConnesCAT0.thm_4_2_baumConnes
+#print axioms BaumConnesCAT0.thm_4_5_baumConnes
+#print axioms BaumConnesCAT0.thm_3_6_1_mh
+#print axioms BaumConnesCAT0.thm_3_6_1_decay
+#print axioms BaumConnesCAT0.thm_3_6_1_baumConnes
+#print axioms BaumConnesCAT0.thm_3_6_2_odh
+#print axioms BaumConnesCAT0.thm_3_6_2_decay
+#print axioms BaumConnesCAT0.thm_3_6_2_baumConnes
+#print axioms BaumConnesCAT0.exists_layer
+#print axioms BaumConnesCAT0.lem_3_2_1
+#print axioms BaumConnesCAT0.lem_3_2_2
+#print axioms BaumConnesCAT0.thm_3_3_1_badSet
+#print axioms BaumConnesCAT0.thm_3_3_1_mh
+#print axioms BaumConnesCAT0.thm_3_3_2
+#print axioms BaumConnesCAT0.cor_3_7_odh
+#print axioms BaumConnesCAT0.cor_3_7_decay
+#print axioms BaumConnesCAT0.cor_3_7_baumConnes
+#print axioms BaumConnesCAT0.cor_3_7_fourManifold_odh
+#print axioms BaumConnesCAT0.cor_3_7_fourManifold
+#print axioms BaumConnesCAT0.cor_3_4_odh
+#print axioms BaumConnesCAT0.cor_3_4_decay
+#print axioms BaumConnesCAT0.cor_3_4_baumConnes
+#print axioms BaumConnesCAT0.PolygonalComplex.hasFiniteHolonomy_of_rationalAngles
+#print axioms BaumConnesCAT0.thm_5_7_mh
+#print axioms BaumConnesCAT0.thm_5_7_decay
+#print axioms BaumConnesCAT0.thm_5_7_baumConnes
+#print axioms BaumConnesCAT0.exists_squareTiling

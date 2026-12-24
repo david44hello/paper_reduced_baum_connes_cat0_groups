@@ -1,0 +1,311 @@
+version: v0.4
+project:
+  name: Reduced Baum-Connes conjecture for CAT(0) groups via operator diameter-halving (Theorems 2.5,
+    3.3, 4.1, 4.2, 4.5, 5.7 and Corollary 2.6)
+  description: 'Lean 4 formalization comparing 15 main statements in RegistryChallenge.lean (7 unconditional,
+    8 conditional): the reduction of zero decay and of the reduced Baum-Connes conjecture to the class
+    C_ODH (Theorem 2.5) and permanence for finitely generated subgroups and subexponential amenable
+    extensions (Corollary 2.6), together with membership in C_MH or C_ODH for proper cocompact CAT(0)
+    spaces whose asymptotic cones have locally compact parallel-set cross-sections and those satisfying
+    the full family hypotheses of thm_3_3_2 (3.3), binary ℓ² products (Theorem 4.1, two factors; finite
+    products are in the companion library Products.lean), finitely generated groups satisfying the
+    tree-action and stabilizer hypotheses of thm_4_2_odh (4.2), proper CAT(0) spaces with geometric
+    actions of finitely generated Coxeter groups (4.5), and proper, locally finite piecewise Euclidean
+    CAT(0) complexes of dimension at most two with a geometric cellular group action and finite flat-edge
+    holonomy (5.7). The companion library BaumConnesCAT0 additionally proves 31 spaces with geometric
+    group actions and finite products satisfying the splitting and factor hypotheses of thm_3_6_2_odh
+    (3.6), Corollaries 3.4 and 3.7, and the spaces and families of thm_4_4_1, thm_4_4_2 and thm_4_4_3
+    (4.4). Theorem 6.1 on real-analytic four-manifolds, Proposition 3.5 and Propositions 7.1 and 7.2
+    are not formalized. The 15 compared statements use at most two cited hypotheses (HasPolynomialPartitions
+    and DecayCriterion); companion library theorems take further cited hypotheses listed in WHAT_TO_READ.md.
+    No result of the paper is assumed.'
+  authors:
+  - Dave Goel
+  license: Apache-2.0
+  responsible_maintainers:
+  - Dave Goel
+classification:
+  arxiv:
+  - math.KT
+  - math.GR
+  - math.OA
+  - math.MG
+  msc2020:
+  - 19K56
+  - 20F65
+  - 46L80
+  - 53C23
+sources:
+- title: Reduced Baum-Connes Conjecture Proven for New Families of CAT(0) Groups
+  authors:
+  - Dave Goel
+  id: 10.5281/zenodo.25533818
+  type: paper
+  location: https://doi.org/10.5281/zenodo.25533818
+  relationship: formalizes
+  note: 'Preprint, December 2026. This is the concept DOI for all versions (version 1: doi:10.5281/zenodo.25533819).
+    Numbers of theorems follow version 1.'
+- title: Linear isoperimetric inequalities in cocompact Hadamard spaces
+  authors:
+  - J. W. Peteranderl
+  - S. Stadler
+  id: arXiv:2612.22848
+  type: paper
+  location: https://arxiv.org/abs/2612.22848v1
+  relationship: other
+  note: Proposition 5.7 is the source of hypothesis HasPolynomialPartitions.
+- title: Decay rate and the Baum-Connes conjecture for high rank cocompact lattices
+  authors:
+  - Q. Ma
+  - S. Tiwari
+  - G. Yu
+  id: arXiv:2612.24252
+  type: paper
+  location: https://arxiv.org/abs/2612.24252v1
+  relationship: other
+  note: Lemma 6.4 is the source of hypothesis DecayCriterion. Theorems 1.6 and 5.1 cover the trivial-kernel
+    case used in Theorem 2.5.
+- title: Dynamical complexity and controlled operator K-theory
+  authors:
+  - E. Guentner
+  - R. Willett
+  - G. Yu
+  id: Asterisque 451 (2024)
+  type: paper
+  location: https://arxiv.org/abs/1609.02093
+  relationship: other
+  note: Definition B.1 is the form of the reduced Baum-Connes conjecture used here. Theorem B.3 states
+    its equivalence with the usual form.
+- title: Rank rigidity for Hadamard spaces
+  authors:
+  - N. Cavallucci
+  - A. Lytchak
+  - S. Stadler
+  id: arXiv:2612.31289
+  type: paper
+  location: https://arxiv.org/abs/2612.31289v1
+  relationship: other
+  note: Theorems A and B are the sources of hypotheses RankRigidityA and RankRigidityB. Used only
+    in companion library theorems.
+- title: Nagata dimension, quasisymmetric embeddings, and Lipschitz extensions
+  authors:
+  - U. Lang
+  - T. Schlichenmaier
+  id: arXiv:math/0410048
+  type: paper
+  location: https://arxiv.org/abs/math/0410048
+  relationship: other
+  note: Int. Math. Res. Not. 2005, no. 58, 3625-3655. Propositions 3.3 and 3.6 are the sources of
+    hypotheses BuildingDimension and HomogeneousDimension. Used only in companion library theorems.
+- title: The de Rham decomposition theorem for metric spaces
+  authors:
+  - T. Foertsch
+  - A. Lytchak
+  id: arXiv:math/0605419
+  type: paper
+  location: https://arxiv.org/abs/math/0605419
+  relationship: other
+  note: Geom. Funct. Anal. 18 (2008), 120-143. Corollary 1.3 is the source of hypothesis ProductIsometries.
+    Used only in companion library theorems.
+- title: Geodesically complete spaces with an upper curvature bound
+  authors:
+  - A. Lytchak
+  - K. Nagano
+  id: arXiv:1804.05189
+  type: paper
+  location: https://arxiv.org/abs/1804.05189
+  relationship: other
+  note: Geom. Funct. Anal. 29 (2019), 295-342. Section 1.2 with Proposition 5.3 and Corollary 5.4
+    is the source of hypothesis CompactEmbedding. Used only in companion library theorems.
+- title: Tree-graded spaces and asymptotic cones of groups
+  authors:
+  - C. Drutu
+  - M. V. Sapir
+  id: arXiv:math/0405030
+  type: paper
+  location: https://arxiv.org/abs/math/0405030
+  relationship: other
+  note: Topology 44 (2005), 959-1058. Theorem 5.1 (3) is the source of hypothesis TreeGradedOrbits.
+    Used only in companion library theorems.
+- title: Projections and relative hyperbolicity
+  authors:
+  - A. Sisto
+  id: arXiv:1010.4552
+  type: paper
+  location: https://arxiv.org/abs/1010.4552
+  relationship: other
+  note: Enseign. Math. 59 (2013), 165-181. Theorem 2.14 is the source of hypothesis ProjectionSystems,
+    Definition 1.8 of the notion of relative hyperbolicity. Used only in companion library theorems.
+- title: Asymptotic dimension of 3-dimensional CAT(0) manifolds
+  authors:
+  - P. Papasoglu
+  - E. Swenson
+  id: arXiv:2609.01819
+  type: paper
+  location: https://arxiv.org/abs/2609.01819v2
+  relationship: other
+  note: Theorem 4.4 is the source of hypothesis ThreeManifoldDimension. Used only in companion library
+    theorems.
+prover:
+  name: Lean
+  version: v4.35.0
+dependencies:
+- name: mathlib
+  version: v4.35.0
+artifacts:
+  lean_root: .
+  readme: README.md
+  reading_guide: WHAT_TO_READ.md
+  claim_map: CLAIM_MAP.tsv
+  axiom_probe: PrintAxioms.lean
+  challenge_module: RegistryChallenge
+  solution_module: RegistrySolution
+  comparator_config: comparator.json
+  frozen_manifest: FROZEN_STATEMENTS_SHA256SUMS
+  lakefile: lakefile.toml
+  lake_manifest: lake-manifest.json
+  lean_toolchain: lean-toolchain
+  verification_script: scripts/check.sh
+summary:
+  title: Reduced Baum-Connes conjecture for CAT(0) groups via operator diameter-halving (Theorems
+    2.5, 3.3, 4.1, 4.2, 4.5, 5.7 and Corollary 2.6)
+  abstract: 'Machine-checked proofs in Lean 4 comparing 15 main statements: a group acting properly
+    and cocompactly by isometries on a nonempty proper CAT(0) space in C_ODH (and its finitely generated
+    subgroups and subexponential amenable extensions) has zero convolution decay rate and satisfies
+    the reduced Baum-Connes conjecture, given polynomial partitions of Peteranderl and Stadler and
+    a criterion of Ma, Tiwari and Yu; and C_ODH or C_MH contains spaces satisfying the cone/contracting
+    hypotheses of Theorem 3.3, proper CAT(0) spaces with geometric actions of finitely generated Coxeter
+    groups, and proper locally finite two-dimensional piecewise Euclidean CAT(0) complexes with geometric
+    cellular actions and finite flat-edge holonomy, and is closed under binary ℓ² products (Theorem
+    4.1, two factors; finite products are in the companion library Products.lean) and the tree-action
+    stabilizer hypothesis of Theorem 4.2. Companion library modules additionally cover Theorems 3.6
+    and 4.4 and Corollaries 3.4 and 3.7.'
+status:
+  completeness: conditional
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  scope: 'RegistryChallenge.lean compares 15 main statements (7 unconditional, 8 conditional: Theorem
+    2.5, Corollary 2.6, Theorem 3.3, Theorem 4.1 for two factors, membership in Theorems 4.2 and 4.5,
+    and Theorem 5.7), selected to fit the 1,000-line challenge-file budget with at most two cited
+    hypotheses (HasPolynomialPartitions and DecayCriterion). The companion library BaumConnesCAT0
+    additionally proves 31 mapped declarations (13 unconditional, 18 conditional: Theorems 3.6 and
+    4.4, Corollaries 3.4 and 3.7, and the decay and Baum-Connes conclusions of Theorems 4.2 and 4.5).
+    Not formalized: Theorem 6.1, Propositions 3.5, 7.1 and 7.2. Modeling choices: (1) CAT(0) spaces
+    are metric spaces with geodesics and the comparison inequality for a point on a side. (2) The
+    reduced Baum-Connes conjecture is stated with localization algebras (Guentner, Willett and Yu,
+    Definition B.1). (3) Graphs of groups are given by the action on a tree. (4) The Coxeter theorem
+    is stated for every proper CAT(0) space with a geometric action of the group. (5) Manifolds in
+    Corollary 3.7 are proper CAT(0) spaces that are topological manifolds. WHAT_TO_READ.md lists all
+    hypotheses with their sources.'
+automation:
+  methods:
+  - method: agent
+    models: []
+    tool_setup: Written with the help of AI.
+fidelity:
+  divergences: 'The compared and companion statements match the printed ones under the models listed
+    in scope, with one explicit additional hypothesis: Definition 5.1 of the paper defines cellularly
+    cocompact as admitting a proper cocompact cellular isometric action of a discrete group (IsGeometricAction
+    and IsCellular), and thm_5_7_mh additionally takes [ProperSpace X] explicitly (derived in the
+    paper from the locally finite cocompact piecewise Euclidean CAT(0) structure, not derived in Lean);
+    hasFiniteHolonomy_of_rationalAngles takes IsCAT0, IsGeometricAction and IsCellular without an
+    explicit [ProperSpace X]. Some proofs differ from the printed ones: Theorem 3.6 uses finite asymptotic
+    Assouad-Nagata dimension of buildings and symmetric spaces rather than Proposition 3.5, Theorem
+    4.4 (3) uses median graphs, Theorem 4.5 uses the geometric representation and a colouring of the
+    reflections, and Theorem 5.7 cuts finite sets at a geometric median and uses no disk diagrams.'
+review:
+  status: agent-reviewed
+  reviewers: []
+  notes: The statements were compared with the paper, and the proofs were checked with Lean's kernel
+    and lake comparator.
+alignment:
+  namespace: BaumConnesCAT0
+  statements:
+  - source: 'Theorem 2.5, zero decay. For a proper cocompact isometric action of Γ on a nonempty proper
+      CAT(0) space X in C_ODH and the word length of any finite generating family, log C_w(R) / R
+      tends to 0. In Lean: proved given HasPolynomialPartitions.'
+    lean: BaumConnesCAT0.thm_2_5_decay
+    module: RegistryChallenge
+    status: proved
+  - source: 'Theorem 2.5, Baum-Connes. Under the same hypotheses Γ satisfies the reduced Baum-Connes
+      conjecture with trivial complex coefficients. In Lean: proved given HasPolynomialPartitions,
+      DecayCriterion.'
+    lean: BaumConnesCAT0.thm_2_5_baumConnes
+    module: RegistryChallenge
+    status: proved
+  - source: 'Corollary 2.6, subgroups, zero decay. Every finitely generated subgroup of Γ has zero
+      decay rate, also a distorted one. In Lean: proved given HasPolynomialPartitions.'
+    lean: BaumConnesCAT0.cor_2_6_subgroup_decay
+    module: RegistryChallenge
+    status: proved
+  - source: 'Corollary 2.6, subgroups, Baum-Connes. Every finitely generated subgroup of Γ satisfies
+      the reduced Baum-Connes conjecture. In Lean: proved given HasPolynomialPartitions, DecayCriterion.'
+    lean: BaumConnesCAT0.cor_2_6_subgroup_baumConnes
+    module: RegistryChallenge
+    status: proved
+  - source: 'Corollary 2.6, extensions, zero decay. A finitely generated extension E of a subgroup
+      H of Γ by N with log |N ∩ B_E(R)| = o(R) has zero decay rate. Amenability of N is not used for
+      this part. In Lean: proved given HasPolynomialPartitions.'
+    lean: BaumConnesCAT0.cor_2_6_extension_decay
+    module: RegistryChallenge
+    status: proved
+  - source: 'Corollary 2.6, extensions, Baum-Connes. If N is also amenable, E satisfies the reduced
+      Baum-Connes conjecture. In Lean: proved given HasPolynomialPartitions, DecayCriterion.'
+    lean: BaumConnesCAT0.cor_2_6_extension_baumConnes
+    module: RegistryChallenge
+    status: proved
+  - source: 'Theorem 3.3 (1), bad sets. If in every asymptotic cone of a proper cocompact CAT(0) space
+      every parallel set has a locally compact cross-section, then for each β, C₁ ≥ 1 and all sufficiently
+      large R, badSet R Δ Y p m = ∅ whenever scaleD R * R ≤ Δ ≤ C₁ * R ^ β, Y is finite, and Δ / 10
+      ≤ m * R. In Lean: proved without cited results.'
+    lean: BaumConnesCAT0.thm_3_3_1_badSet
+    module: RegistryChallenge
+    status: proved
+  - source: 'Theorem 3.3 (1), membership. Under the same hypotheses X belongs to C_MH. In Lean: proved
+      without cited results.'
+    lean: BaumConnesCAT0.thm_3_3_1_mh
+    module: RegistryChallenge
+    status: proved
+  - source: 'Theorem 3.3 (2). A proper cocompact CAT(0) space with a family of nonempty closed sets,
+      uniformly in C_ODH, that satisfies (P1*), (P2) and (P3) belongs to C_ODH. The sets need not
+      be convex. In Lean: proved without cited results.'
+    lean: BaumConnesCAT0.thm_3_3_2
+    module: RegistryChallenge
+    status: proved
+  - source: 'Theorem 4.1, two factors. The product of two spaces in C_ODH with the ℓ² metric belongs
+      to C_ODH. In Lean: proved without cited results.'
+    lean: BaumConnesCAT0.thm_4_1
+    module: RegistryChallenge
+    status: proved
+  - source: 'Theorem 4.2, membership. A finitely generated group acting on a tree, such that every
+      orbit of vertices contains a vertex whose stabilizer belongs to C_ODH for the restricted word
+      metric, belongs to C_ODH. Edge stabilizers are arbitrary. In Lean: proved without cited results.'
+    lean: BaumConnesCAT0.thm_4_2_odh
+    module: RegistryChallenge
+    status: proved
+  - source: 'Theorem 4.5, membership. Every proper CAT(0) space on which a finitely generated Coxeter
+      group acts geometrically belongs to C_ODH. The Davis complex is such a space by the theorems
+      of Davis and Moussong, which are not part of the statement. In Lean: proved without cited results.'
+    lean: BaumConnesCAT0.thm_4_5_odh
+    module: RegistryChallenge
+    status: proved
+  - source: 'Theorem 5.7, membership. A proper, locally finite piecewise Euclidean CAT(0) complex
+      of dimension at most two with a geometric cellular group action and finite flat-edge holonomy
+      belongs to C_MH. The proof in Lean cuts finite sets at a geometric median and uses no disk diagrams.
+      In Lean: proved without cited results.'
+    lean: BaumConnesCAT0.thm_5_7_mh
+    module: RegistryChallenge
+    status: proved
+  - source: 'Theorem 5.7, zero decay. The group has zero decay rate. In Lean: proved given HasPolynomialPartitions.'
+    lean: BaumConnesCAT0.thm_5_7_decay
+    module: RegistryChallenge
+    status: proved
+  - source: 'Theorem 5.7, Baum-Connes. The group satisfies the reduced Baum-Connes conjecture. In
+      Lean: proved given HasPolynomialPartitions, DecayCriterion.'
+    lean: BaumConnesCAT0.thm_5_7_baumConnes
+    module: RegistryChallenge
+    status: proved
