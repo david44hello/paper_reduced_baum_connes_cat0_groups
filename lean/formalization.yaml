@@ -12,10 +12,12 @@ project:
     tree-action and stabilizer hypotheses of thm_4_2_odh (4.2), proper CAT(0) spaces with geometric
     actions of finitely generated Coxeter groups (4.5), and proper, locally finite piecewise Euclidean
     CAT(0) complexes of dimension at most two with a geometric cellular group action and finite flat-edge
-    holonomy (5.7). The companion library BaumConnesCAT0 additionally proves 31 spaces with geometric
-    group actions and finite products satisfying the splitting and factor hypotheses of thm_3_6_2_odh
-    (3.6), Corollaries 3.4 and 3.7, and the spaces and families of thm_4_4_1, thm_4_4_2 and thm_4_4_3
-    (4.4). Theorem 6.1 on real-analytic four-manifolds, Proposition 3.5 and Propositions 7.1 and 7.2
+    holonomy (5.7). The companion library BaumConnesCAT0 additionally proves 31 companion
+    declarations (13 unconditional, 18 conditional: membership, zero-decay, and reduced
+    Baum-Connes conclusions covering finite products and Theorem 3.6 under the splitting and
+    factor hypotheses of thm_3_6_2_odh, Corollaries 3.4 and 3.7, the spaces and families of
+    thm_4_4_1, thm_4_4_2 and thm_4_4_3 in Theorem 4.4, Lemma 2.3, Proposition 2.4, Proposition
+    3.1(1), Lemma 3.2, and Definition 5.1). Theorem 6.1 on real-analytic four-manifolds, Proposition 3.5 and Propositions 7.1 and 7.2
     are not formalized. The 15 compared statements use at most two cited hypotheses (HasPolynomialPartitions
     and DecayCriterion); companion library theorems take further cited hypotheses listed in WHAT_TO_READ.md.
     No result of the paper is assumed.'
@@ -204,8 +206,8 @@ status:
 automation:
   methods:
   - method: agent
-    models: []
-    tool_setup: Written with the help of AI.
+    models: [Claude, Gemini, ChatGPT]
+    tool_setup: "Written with the help of AI: Claude, Gemini and ChatGPT wrote the Lean files."
 fidelity:
   divergences: 'The compared and companion statements match the printed ones under the models listed
     in scope, with one explicit additional hypothesis: Definition 5.1 of the paper defines cellularly
@@ -220,8 +222,7 @@ fidelity:
 review:
   status: agent-reviewed
   reviewers: []
-  notes: The statements were compared with the paper, and the proofs were checked with Lean's kernel
-    and lake comparator.
+  notes: "The statements were compared with the paper, and the proofs were checked with Lean's kernel and lake comparator."
 alignment:
   namespace: BaumConnesCAT0
   statements:

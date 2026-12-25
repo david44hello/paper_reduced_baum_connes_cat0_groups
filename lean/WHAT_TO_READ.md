@@ -2,6 +2,8 @@
 
 This guide belongs to the Lean 4 formalization of *Reduced Baum–Connes Conjecture Proven for New Families of CAT(0) Groups* (doi:10.5281/zenodo.25533818, all versions). Numbers of theorems follow version 1.
 
+Comments in the library, including those above the compared theorems and at the head of a file, are short descriptions. They do not always repeat each hypothesis. What is proved is the Lean statement below the comment.
+
 ## The main results
 
 All names are in the namespace `BaumConnesCAT0`. "Membership" means that the space belongs to the class `C_ODH` (`MemODH`) or to the included class `C_MH` (`MemMH`, with `C_MH ⊆ C_ODH`; strict containment is not asserted by the compared theorems). The library maps 46 declarations (20 unconditional, 26 conditional): 15 of them (7 unconditional, 8 conditional) are compared by `lake comparator` in `RegistryChallenge.lean`, and the remaining 31 (13 unconditional, 18 conditional) are companion library theorems.
@@ -36,7 +38,7 @@ Each is a proposition in Lean and appears as a hypothesis of the theorems that u
 | Hypothesis | Content | Source | Used in |
 |---|---|---|---|
 | `HasPolynomialPartitions X` | finite subsets of `X` have partitions of mesh `s` whose squared Lipschitz constant decays like a power of `s` | [PS1], Proposition 5.7 | every zero decay and Baum–Connes conclusion |
-| `DecayCriterion` | a finitely generated group `E` surjecting onto `Q` satisfies the reduced Baum–Connes conjecture if `Q` has zero decay for the image generating family, the kernel `N` is amenable, `log |N ∩ B_E(R)| = o(R)` for `E`'s word metric, and `Q` embeds in a group acting geometrically on a proper CAT(0) space | [MTY], Lemma 6.4 (Theorems 1.6 and 5.1 for trivial kernel) | every Baum–Connes conclusion |
+| `DecayCriterion` | a finitely generated group `E` surjecting onto `Q` satisfies the reduced Baum–Connes conjecture if `Q` has zero decay for the image generating family, the kernel `N` is amenable, `log card(N ∩ B_E(R)) = o(R)` for `E`'s word metric, and `Q` embeds in a group acting geometrically on a proper CAT(0) space | [MTY], Lemma 6.4 (Theorems 1.6 and 5.1 for trivial kernel) | every Baum–Connes conclusion |
 | `RankRigidityA`, `RankRigidityB` | a nontrivial Hadamard space with a geometric action (A), or a nontrivial cocompact Hadamard space with a group of isometries satisfying the duality condition (B), has a periodic line of rank one, or is a symmetric space or Euclidean building of higher rank, or is a product | [CLS], Theorems A and B | Theorem 3.6 (companion library) |
 | `BuildingDimension`, `HomogeneousDimension` | Euclidean buildings and homogeneous Hadamard manifolds have finite asymptotic Assouad–Nagata dimension (`AsdimANLE`, with a lower scale threshold `s₀`, implied by the stronger all-scale finite Nagata dimension of [LS]) | [LS], Propositions 3.3 and 3.6 | Theorem 3.6, Corollary 3.7 (companion library) |
 | `ProductIsometries` | an isometry of a finite `ℓ²` product of a finite-dimensional Euclidean space and nontrivial irreducible geodesic spaces not isometric to `ℝ` permutes those factors, provided the product has finite affine rank | [FL], Corollary 1.3 | Theorem 3.6 (2) (companion library) |

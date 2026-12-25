@@ -786,7 +786,8 @@ def StronglyContracting (D₁ : ℝ) (P : Set X) : Prop :=
   ∀ (z : X) (r : ℝ), Disjoint (Metric.closedBall z r) P → ∀ x ∈ Metric.closedBall z r, ∀ y ∈ Metric.closedBall z r,
     ∀ q q', IsNearest P x q → IsNearest P y q' → dist q q' ≤ D₁
 
-/-- **(P1*)** Only subexponentially many pieces fellow-travel a geodesic segment of length `0.04 Δ`. -/
+/-- **(P1*)** For `dist x y = 0.04 Δ` at admissible scales, only finitely many indices `i` have `P i` within `6 R + 9 D₁` of both endpoints `x` and `y`,
+and their count is at most `exp (C₃ R / (log R)²)`. -/
 def FellowTravelBound {I : Type*} (D₁ : ℝ) (P : I → Set X) : Prop :=
   ∀ β C₁ : ℝ, 1 ≤ β → 1 ≤ C₁ → ∃ C₃ R₀ : ℝ, 0 < C₃ ∧ ∀ R, R₀ ≤ R → ∀ Δ : ℝ, scaleD R * R ≤ Δ → Δ ≤ C₁ * R ^ β → ∀ x y : X, dist x y = 0.04 * Δ →
       {i | Metric.infDist x (P i) ≤ 6 * R + 9 * D₁ ∧ Metric.infDist y (P i) ≤ 6 * R + 9 * D₁}.Finite ∧
